@@ -1,0 +1,7 @@
+[workspace]
+members = ["crates/sample", "crates/rdynamic"]
+resolver = "3"
+
+[workspace.dependencies]
+glam = { version = "0.33", features = ["mint"] }
+raylib = { version = "6.0.0", features = ["raygui", "mint"] }
